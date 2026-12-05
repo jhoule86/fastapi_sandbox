@@ -34,7 +34,7 @@ A [fastapi](https://fastapi.tiangolo.com/) app for testing HTTP/REST clients.
 
 You may want to craft custom json for usage with endpoints like `get` and `match`:
 1. Make a copy of the proper directory, using a meaningful name in place of `sample`:
-    * Requests: [bin/response/sample](bin/request/sample)
+    * Requests: [bin/request/sample](bin/request/sample)
     * Responses:  [bin/response/sample](bin/response/sample)
 2. Upload the new `payload.json` file to reflect the json payload to be returned and/or matched
 3. Update or remove the new `headers.json` file to reflect the headers to be returned and/or matched
