@@ -43,7 +43,7 @@ You may want to craft custom json for usage with endpoints like `get` and `match
 
 Use the run script for your platform (**make sure you are using your virtual python environment where fastapi is installed.** You may need to update the execution path!):
 * Unix: [run.sh](run.sh)
-* Windows: [run.cmd](run(the python path will differ by version/system).cmd)
+* Windows: [run.cmd](run.cmd)
 
 ## Usage
 
