@@ -49,32 +49,22 @@ Use the run script for your platform (**make sure you are using your virtual pyt
 
 **The included [http_requests/sample.http](http_requests/sample.http) file contains example requests for execution via clients such as the [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) extension for VS Code.**
 
-### endpoint: get
+| endpoint | description |
+| --- | --- |
+| `get` | returns a simple json response based on a small `TransactionData` model that is implemented via pydantic. |
+| `post` | echoes a simple json request that is expected to match the schema of the `TransactionData` model that is implemented via pydantic. |
+| `json` | returns canned json responses and headers. |
+| `match` endpoint compares the input data sent via `POST` or `PUT` against canned data. If canned headers are found for the tag in the URL, those will be compared as well. A list of mismatches (or lack thereof) is returned as JSON. |
 
-The `get` endpoint returns a simple json response based on a small `TransactionData` model that is implemented via pydantic.
+## Testing
 
-### endpoint: post
-
-The `post` endpoint echoes a simple json request that is expected to match the schema of the `TransactionData` model that is implemented via pydantic.
-
-### endpoint: json
-
-The `json` endpoint returns canned json responses and headers.
-
-### endpoint: match
-
-The `match` endpoint compares the input data sent via `POST` or `PUT` against canned data. If canned headers are found for the tag in the URL, those will be compared as well.
-A list of mismatches (or lack thereof) is returned as JSON.
-
-### Testing
-
-## Pytest
+### Pytest
 The [pytest](https://pypi.org/project/pytest/) tests in [test/pytest](test/pytest) can be executed using the pytest library.
 
 If this app was properly installed, so was pytest!
 Simply execute `pytest` in the project's directory (with the virtual environment activated) and the tests will be run.
 
-## Karate
+### Karate
 The [karate](https://karatelabs.github.io/karate/) tests in [test/karate](test/karate) can be executed using a karate executable.
 
 **This repository does NOT contain a karate executable.**
