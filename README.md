@@ -54,7 +54,7 @@ Use the run script for your platform (**make sure you are using your virtual pyt
 | `get` | returns a simple json response based on a small `TransactionData` model that is implemented via pydantic. |
 | `post` | echoes a simple json request that is expected to match the schema of the `TransactionData` model that is implemented via pydantic. |
 | `json` | returns canned json responses and headers. |
-| `match` endpoint compares the input data sent via `POST` or `PUT` against canned data. If canned headers are found for the tag in the URL, those will be compared as well. A list of mismatches (or lack thereof) is returned as JSON. |
+| `match` | compares the input data sent via `POST` or `PUT` against canned data. If canned headers are found for the tag in the URL, those will be compared as well. A list of mismatches (or lack thereof) is returned as JSON. |
 
 ## Testing
 
