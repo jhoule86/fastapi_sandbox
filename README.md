@@ -15,7 +15,7 @@ A [fastapi](https://fastapi.tiangolo.com/) app for testing HTTP/REST clients.
 **Notice:** The following examples are for debian-based linux such as Ubuntu and may not reflect the system in use.
 
 1. Install `python3` and the associated `pip` and `venv` packages
-    - for ubuntu, the command is:
+    - for Debian-based Linux such as Ubuntu and Mint, the command is:
         ```
         sudo apt install python3 python3-pip python3-venv
         ```
