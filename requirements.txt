@@ -1,4 +1,4 @@
-fastapi[standard-no-fastapi-cloud-cli]==0.141.1
+fastapi[standard-no-fastapi-cloud-cli]==0.170.3
 pydantic==2.13.5
 
 pytest==9.1.1
